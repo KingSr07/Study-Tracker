@@ -1,0 +1,13 @@
+{
+  "name": "ReelRoom — Watch Together",
+  "short_name": "ReelRoom",
+  "description": "Watch videos together, chat, and save your sessions.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101112",
+  "theme_color": "#101112",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
+
